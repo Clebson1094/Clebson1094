@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/clebson-junior-6204a526a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://clebsonjunior.vercel.app/pt"><img src="https://img.shields.io/badge/Portf%C3%B3lio-111111?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 </p>
 
 ---
@@ -12,6 +13,7 @@
 
 - **Plataforma de vendas em lives:** o lojista cadastra produtos pelo celular, o cliente pede pela vitrine online e o pedido chega pronto no WhatsApp, com o estoque já reservado.
 - **Painel administrativo multiempresa:** cada empresa gerencia o próprio catálogo, com login, permissões e ordenação por arrastar e soltar.
+- **JV Modas:** site e catálogo de uma loja de moda, com categorias, vitrine de produtos e contato pelo WhatsApp (Next.js, Tailwind e Supabase).
 - **Lojas e catálogos com pedido pelo WhatsApp** para comércios de moda e distribuição.
 
 ### 🌐 Sites publicados
@@ -37,4 +39,4 @@
 
 ---
 
-<p align="center"><i>Precisa de um site ou sistema? Me chama no LinkedIn.</i></p>
+<p align="center"><i>Precisa de um site ou sistema? Me chama no LinkedIn ou veja meu portfólio.</i></p>
