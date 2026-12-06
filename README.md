@@ -1,58 +1,40 @@
-<!-- 👋 Apresentação -->
-<h1 align="center">👋 Olá, eu sou o Clebson Junior</h1>
+<h1 align="center">Clébson Júnior</h1>
+<p align="center"><b>Desenvolvedor Web Full Stack</b> · Next.js · React · TypeScript · Supabase</p>
+<p align="center">Crio sites, catálogos e sistemas para pequenos negócios, do layout ao deploy.<br>Também automatizo processos e relatórios com Python.</p>
+
 <p align="center">
-  🚀 Apaixonado por tecnologia e desenvolvimento de sistemas.<br>
-  💻 Estudo e desenvolvo com foco em <b>Python</b>.<br>
-  ☕ Iniciando meus estudos em <b>Java</b> e expandindo meus conhecimentos em desenvolvimento de software.<br>
-  🎯 Busco aprimorar minhas habilidades e criar soluções úteis e bem estruturadas.
+  <a href="https://www.linkedin.com/in/clebson-junior-6204a526a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
 
 ---
 
-## 🧰 Tecnologias e Ferramentas
+### 🚀 No que estou trabalhando
+
+- **Plataforma de vendas em lives:** o lojista cadastra produtos pelo celular, o cliente pede pela vitrine online e o pedido chega pronto no WhatsApp, com o estoque já reservado.
+- **Painel administrativo multiempresa:** cada empresa gerencia o próprio catálogo, com login, permissões e ordenação por arrastar e soltar.
+- **Lojas e catálogos com pedido pelo WhatsApp** para comércios de moda e distribuição.
+
+### 🌐 Sites publicados
+
+| Projeto | O que é | Tecnologias |
+| --- | --- | --- |
+| [Paula Santana Lash Design](https://paula-santana-lashdesign.vercel.app/) | Site de uma lash designer com agendamento pelo WhatsApp | HTML · CSS · JavaScript |
+| [Centro-Oeste Distribuidora Pet](https://centro-oeste-distribuidora-pet.vercel.app/) | Site institucional e catálogo de uma distribuidora pet | Web responsivo |
+| [Ivo Christian](https://ivo-s-site.vercel.app/) | Portfólio de editor de vídeo com animações | Next.js · TypeScript · GSAP |
+
+### 🧰 Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,vscode,git,github" />
+  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,supabase,postgres,vite,python,git,vercel&perline=11" />
+</p>
+
+### 📈 GitHub
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats-delta-sepia-49.vercel.app/api?username=Clebson1094&show_icons=true&count_private=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats-delta-sepia-49.vercel.app/api/top-langs/?username=Clebson1094&layout=compact&theme=tokyonight&hide_border=true&exclude_repo=github-readme-stats,Contagem-Automatizada&langs_count=6" />
 </p>
 
 ---
 
-## 📈 Meu GitHub
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats-delta-sepia-49.vercel.app/api?username=Clebson1094&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats-delta-sepia-49.vercel.app/api/top-langs/?username=Clebson1094&layout=compact&theme=tokyonight&hide_border=true&exclude_repo=github-readme-stats,Contagem-Automatizada&langs_count=4" />
-</p>
-
----
-
-## 🌱 Atualmente estudando
-- 🐍 Python
-- ☕ Java
-- 📚 Estruturas de Dados
-- 💡 Boas práticas de programação
-- 🔧 Desenvolvimento de Software
-
----
-
-## 🌐 Onde me encontrar
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/clebson-junior-6204a526a/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/Clebson1094" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
----
-
-## 🎯 Objetivo
-> Desenvolver soluções cada vez mais eficientes, aprender continuamente e crescer como desenvolvedor, contribuindo com projetos de qualidade.
-
----
-
-<p align="center">
-  ✨ <i>"O segredo do sucesso é começar antes de estar pronto."</i> ✨
-</p>
+<p align="center"><i>Precisa de um site ou sistema? Me chama no LinkedIn.</i></p>
