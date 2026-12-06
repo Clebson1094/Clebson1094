@@ -13,7 +13,7 @@
 
 - **Plataforma de vendas em lives:** o lojista cadastra produtos pelo celular, o cliente pede pela vitrine online e o pedido chega pronto no WhatsApp, com o estoque já reservado.
 - **Painel administrativo multiempresa:** cada empresa gerencia o próprio catálogo, com login, permissões e ordenação por arrastar e soltar.
-- **JV Modas:** site e catálogo de uma loja de moda, com categorias, vitrine de produtos e contato pelo WhatsApp (Next.js, Tailwind e Supabase).
+- **[JV Modas](https://jv-modas.pages.dev/):** site e catálogo de uma loja de moda, com categorias, vitrine de produtos e contato pelo WhatsApp (Next.js, Tailwind e Supabase).
 - **Lojas e catálogos com pedido pelo WhatsApp** para comércios de moda e distribuição.
 
 ### 🌐 Sites publicados
@@ -22,6 +22,7 @@
 | --- | --- | --- |
 | [Paula Santana Lash Design](https://paula-santana-lashdesign.vercel.app/) | Site de uma lash designer com agendamento pelo WhatsApp | HTML · CSS · JavaScript |
 | [Centro-Oeste Distribuidora Pet](https://centro-oeste-distribuidora-pet.vercel.app/) | Site institucional e catálogo de uma distribuidora pet | Web responsivo |
+| [JV Modas](https://jv-modas.pages.dev/) | Site e catálogo de uma loja de moda com contato pelo WhatsApp | Next.js · Tailwind · Supabase |
 | [Ivo Christian](https://ivo-s-site.vercel.app/) | Portfólio de editor de vídeo com animações | Next.js · TypeScript · GSAP |
 
 ### 🧰 Stack
